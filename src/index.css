@@ -1,0 +1,114 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+/* Definition of the design system. All colors, gradients, fonts, etc should be defined here. 
+All colors MUST be HSL.
+*/
+
+@layer base {
+  :root {
+    /* AIET Brand Colors */
+    --background: 210 17% 98%;
+    --foreground: 0 0% 20%;
+
+    --card: 0 0% 100%;
+    --card-foreground: 0 0% 20%;
+
+    --popover: 0 0% 100%;
+    --popover-foreground: 0 0% 20%;
+
+    /* Navy Blue - AIET Primary */
+    --primary: 210 100% 18%;
+    --primary-foreground: 0 0% 100%;
+
+    /* Golden Yellow - AIET Accent */
+    --secondary: 51 100% 50%;
+    --secondary-foreground: 0 0% 20%;
+
+    --muted: 210 17% 95%;
+    --muted-foreground: 0 0% 45%;
+
+    --accent: 51 100% 50%;
+    --accent-foreground: 0 0% 20%;
+
+    --destructive: 0 84.2% 60.2%;
+    --destructive-foreground: 0 0% 100%;
+
+    --border: 214.3 31.8% 91.4%;
+    --input: 214.3 31.8% 91.4%;
+    --ring: 210 100% 18%;
+
+    --radius: 0.75rem;
+    
+    /* Custom AIET tokens */
+    --navy-dark: 210 100% 15%;
+    --navy-light: 210 100% 25%;
+    --gold-dark: 45 100% 45%;
+    --shadow-elegant: 0 4px 12px -2px hsl(210 100% 18% / 0.1);
+
+    --sidebar-background: 0 0% 98%;
+
+    --sidebar-foreground: 240 5.3% 26.1%;
+
+    --sidebar-primary: 240 5.9% 10%;
+
+    --sidebar-primary-foreground: 0 0% 98%;
+
+    --sidebar-accent: 240 4.8% 95.9%;
+
+    --sidebar-accent-foreground: 240 5.9% 10%;
+
+    --sidebar-border: 220 13% 91%;
+
+    --sidebar-ring: 217.2 91.2% 59.8%;
+  }
+
+  .dark {
+    --background: 210 100% 15%;
+    --foreground: 0 0% 98%;
+
+    --card: 210 100% 18%;
+    --card-foreground: 0 0% 98%;
+
+    --popover: 210 100% 18%;
+    --popover-foreground: 0 0% 98%;
+
+    --primary: 51 100% 50%;
+    --primary-foreground: 0 0% 20%;
+
+    --secondary: 210 100% 25%;
+    --secondary-foreground: 0 0% 98%;
+
+    --muted: 210 100% 20%;
+    --muted-foreground: 0 0% 70%;
+
+    --accent: 51 100% 50%;
+    --accent-foreground: 0 0% 20%;
+
+    --destructive: 0 62.8% 50%;
+    --destructive-foreground: 0 0% 98%;
+
+    --border: 210 100% 25%;
+    --input: 210 100% 25%;
+    --ring: 51 100% 50%;
+    --sidebar-background: 240 5.9% 10%;
+    --sidebar-foreground: 240 4.8% 95.9%;
+    --sidebar-primary: 224.3 76.3% 48%;
+    --sidebar-primary-foreground: 0 0% 100%;
+    --sidebar-accent: 240 3.7% 15.9%;
+    --sidebar-accent-foreground: 240 4.8% 95.9%;
+    --sidebar-border: 240 3.7% 15.9%;
+    --sidebar-ring: 217.2 91.2% 59.8%;
+  }
+}
+
+@layer base {
+  * {
+    @apply border-border;
+  }
+
+  body {
+    @apply bg-background text-foreground;
+  }
+}
